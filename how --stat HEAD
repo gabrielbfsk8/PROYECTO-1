@@ -1,0 +1,26 @@
+[33mcommit 74f7fc6d99cccede2367fec53044e4a3d68b9fea[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: gabrielbfsk8 <gabrielbfsk8@gmail.com>
+Date:   Sat Nov 28 10:07:21 2026 +0100
+
+    gabriel prueba sabado
+
+ pag1.html | 9 [32m+++++++++[m
+ 1 file changed, 9 insertions(+)
+
+[33mcommit b765d63e7b301e05e31c32dc710a7317733414c8[m
+Author: Mateus <mgamer01032009@gmail.com>
+Date:   Thu Nov 26 12:28:49 2026 +0100
+
+    Añado PRUEBA.html
+
+ PRUEBA.html | 5 [32m+++++[m
+ 1 file changed, 5 insertions(+)
+
+[33mcommit 54de97e8536ef0bd66bae890b13fe782eb15b824[m
+Author: gabrielbfsk8 <gabrielbfsk8@gmail.com>
+Date:   Thu Nov 26 12:21:09 2026 +0100
+
+    Create pruebas
+
+ pruebas | 1 [32m+[m
+ 1 file changed, 1 insertion(+)
